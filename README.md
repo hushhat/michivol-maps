@@ -6,7 +6,7 @@
 - `index.json` … マスの一覧 (マスごとの大きさと SHA-256)、都道府県ごとのマスの一覧、データの日付
 - `<i>_<j>.rvgm.gz` … 0.5 度四方のマスの道路データ (gzip)。i = floor(緯度 / 0.5)、j = floor(経度 / 0.5)。
   例: いわき駅 (北緯 37.06°, 東経 140.89°) は `74_281.rvgm.gz`
-- 日本の都道府県の陸地に 0.01 度の余裕をつけて覆う 326 マス
+- 日本の都道府県の陸地に 0.01 度の余裕をつけて覆う 326 マス (北方領土と沖ノ鳥島は含まない)。1 マスは南北約 55km・東西約 40〜50km
 
 形式 (RVGM version 2) と作り方は、アプリのリポジトリの `app/src/main/java/com/example/roadvolumeguard/OfflineMap.kt` と
 `tools/build_japan_maps.py` を参照。
