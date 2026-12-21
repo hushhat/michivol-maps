@@ -18,5 +18,7 @@
 
 Overture Maps Foundation の transportation テーマ (リリース 2026-12-16.0、OpenStreetMap 2026-12-05 時点のデータ) から、
 道路の中心線・交差点・横断歩道だけを取り出して作成した。
+横断歩道は、Overture のデータに入っていない点で描かれたもの (`highway=crossing`) を、OpenStreetMap (Overpass API、2026-12-21 時点) から足した
+(`tools/add_crosswalks.py`。すでにある横断歩道から 3m 以内のものは除く)。全国で約 64 万か所。
 
 地図には誤りや古い情報が含まれることがある。道路を渡るときの安全確認は必ず自分で行うこと。
